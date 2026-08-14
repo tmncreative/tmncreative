@@ -7,3 +7,5 @@ TMN Creative is a Fort Worth, Texas web design studio run by Trevor Niemann and 
 - [RIA website compliance guide](https://tmncreative.com/ria-website-compliance-guide)
 - [Selected work](https://tmncreative.com/portfolio)
 - [Trevor Niemann](https://tmncreative.com/trevor)
+
+<!-- This repository powers the public TMN Creative GitHub profile. -->
